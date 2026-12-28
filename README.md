@@ -33,7 +33,3 @@ This project may include third-party utilities, libraries, scripts, or resources
 ## Support
 
 For product information, updates, and help, visit https://iconspacks.com/icon-pack-maker/.
-
----
-
-© Skinpacks. All rights reserved unless otherwise stated.
