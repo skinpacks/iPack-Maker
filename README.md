@@ -1,5 +1,6 @@
 # Icon Pack Maker
 
+<img width="836" height="641" alt="images" src="https://github.com/user-attachments/assets/a36b2dd0-883c-40d7-b104-10c948e76bcb" />
 **Icon Pack Maker** is a Windows utility for creating and installing custom icon packs on Windows 10 and Windows 11.
 
 It provides one-click icon changes and supports the Windows resource format changes introduced in newer Windows 10 builds.
@@ -15,7 +16,6 @@ It provides one-click icon changes and supports the Windows resource format chan
 ## Download
 
 - **Official download page:** https://iconspacks.com/icon-pack-maker/
-- **Direct download:** https://iconspacks.com/IconPackMaker.rar
 
 **Version:** 1.0  
 **Supported operating systems:** Windows 10 and Windows 11
